@@ -1,0 +1,24 @@
+# Fields used by the autofill scaffold (jobbot/autofill/fill_form.py) that
+# aren't already in data/resume.json. Fill these in before using autofill.
+
+first_name: "Josh"
+last_name: "Robins"
+email: "jjrobins21@comcast.net"
+phone: "(609) 457-9473"
+location: "Ventnor, NJ"
+
+# Optional -- leave blank to skip filling that field.
+linkedin_url: ""
+portfolio_url: ""
+website_url: ""
+
+# Paths to the generic (non-tailored) resume/cover-letter files to upload
+# when a per-job tailored one hasn't been generated yet. Paths are relative
+# to the repo root.
+default_resume_file: ""
+default_cover_letter_file: ""
+
+# Standard EEO / work-authorization answers some ATS forms ask for.
+# Leave blank to skip -- the autofill script will never guess these.
+work_authorized_us: "Yes"
+requires_sponsorship: "No"

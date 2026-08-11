@@ -1,0 +1,28 @@
+# Companies to poll via their public ATS job-board APIs. These are
+# per-company, so you need to add the ones you're interested in.
+#
+# How to find a token/slug:
+#   Greenhouse: careers URL looks like https://job-boards.greenhouse.io/{token}
+#               or https://boards.greenhouse.io/{token} -- the token is the slug.
+#   Lever:      careers URL looks like https://jobs.lever.co/{site}
+#   Ashby:      careers URL looks like https://jobs.ashbyhq.com/{board_name}
+#
+# Example (uncomment and edit with real companies you're targeting):
+# greenhouse:
+#   - "some-company-token"
+# lever:
+#   - "some-company-site"
+# ashby:
+#   - "some-company-board"
+
+greenhouse: []
+lever: []
+ashby: []
+
+# Free-text search terms run against Remotive (remote jobs aggregator,
+# public API, no per-company setup needed).
+remotive_searches:
+  - "sales development representative"
+  - "digital marketing coordinator"
+  - "implementation specialist"
+  - "operations coordinator"

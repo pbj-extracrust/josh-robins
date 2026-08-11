@@ -1,0 +1,58 @@
+# Target-role criteria used by jobbot/filters.py to score and filter incoming
+# job postings. Edit this file any time your search changes.
+
+titles:
+  # Any posting whose title contains one of these phrases (case-insensitive)
+  # is a candidate match.
+  - "Implementation Specialist"
+  - "Operations Coordinator"
+  - "Operations Specialist"
+  - "Operations Analyst"
+  - "Sales Development Representative"
+  - "SDR"
+  - "Digital Marketing Specialist"
+  - "Digital Marketing Coordinator"
+  - "Marketing Coordinator"
+
+locations:
+  remote_us: true
+  regions:
+    - "Ventnor, NJ"
+    - "South Jersey"
+    - "Philadelphia, PA"
+    - "New York, NY"
+    - "NYC"
+  relocation_ok: true
+
+seniority:
+  entry_to_mid_only: true
+  # Postings whose title contains any of these are dropped.
+  exclude_title_keywords:
+    - "Senior"
+    - " Sr."
+    - "Director"
+    - "VP"
+    - "Vice President"
+    - "Head of"
+    - "Principal"
+    - "Staff "
+  # Postings whose description asks for this many years or more are dropped.
+  max_years_experience_required: 5
+
+compensation:
+  # Minimum acceptable base or OTE (on-target earnings), in USD/year.
+  # Postings with no listed salary are NOT auto-dropped (most listings omit
+  # it) -- they're just flagged as "salary unknown" in the tracker.
+  min_salary: 55000
+
+exclusions:
+  # Postings matching any of these (case-insensitive substring) are dropped
+  # outright regardless of title/location match.
+  keywords:
+    - "100% commission"
+    - "commission only"
+    - "commission-only"
+    - "straight commission"
+    - "1099 contractor"
+    - "unpaid"
+    - "no base salary"

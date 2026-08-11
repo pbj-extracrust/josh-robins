@@ -1,0 +1,7 @@
+requests>=2.31
+PyYAML>=6.0
+python-docx>=1.1
+
+# Optional -- only needed if you use these features:
+# anthropic          # for automatic tailoring via `jobbot tailor` (ANTHROPIC_API_KEY)
+# playwright         # for `jobbot autofill` (also run: playwright install chromium)

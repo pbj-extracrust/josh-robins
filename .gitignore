@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local tracker DB and generated documents -- personal data, don't commit.
+data/applications.db
+output/resumes/*.docx
+output/cover_letters/*.docx
+output/prompts/*.md
+!output/resumes/.gitkeep
+!output/cover_letters/.gitkeep
+!output/prompts/.gitkeep
+
+.env

@@ -1,0 +1,84 @@
+{
+  "name": "Josh Robins",
+  "location": "Ventnor, NJ (EST)",
+  "phone": "(609) 457-9473",
+  "email": "jjrobins21@comcast.net",
+  "summary": "Enthusiastic and driven individual with over two years of Sales and Marketing experience. Proven track record of establishing rapport and developing relationships with new and existing customers.",
+  "core_competencies": [
+    "New business development & pipeline management",
+    "Consultative, digital marketing solutions",
+    "Cross-channel campaigns (email, web, social)",
+    "CRM & pipeline tracking (Pipedrive)",
+    "Client relationship management",
+    "PowerPoint & Excel analysis"
+  ],
+  "experience": [
+    {
+      "title": "Business Development & Digital Marketing",
+      "employer": "Rich Energy Solutions",
+      "location": "Northfield, NJ",
+      "start": "2024-02",
+      "end": null,
+      "bullets": [
+        "Identify and qualify new business prospects using Lusha and Constant Contact. Manage the full pipeline in Pipedrive, securing new channel partners through consultative, needs-based selling.",
+        "Assist the Head of Sales through scheduling, cold/warm calling leads, and overall productivity.",
+        "Develop presentations, webinars, and marketing material that demonstrate subject-matter expertise and grow demand across contractor, small-business, and public-sector audiences.",
+        "Redesigned the partner onboarding workflow, cutting time-to-activation from 1-2 months to 2 days, a scalable process improvement that accelerated new-business ramp.",
+        "Redesigned websites and implemented a \"Partner Portal\" that helps partners find useful one-page marketing documents, videos, and instructions."
+      ]
+    },
+    {
+      "title": "Independent Researcher",
+      "employer": "Rutgers University",
+      "location": "New Brunswick, NJ",
+      "start": "2023-01",
+      "end": "2023-05",
+      "bullets": [
+        "Designed and administered a multi-layered survey instrument (Qualtrics, JavaScript) and analyzed participant data -- the research and data-interpretation skills behind effective campaign and performance analysis."
+      ]
+    },
+    {
+      "title": "Web Designer (Contract)",
+      "employer": "Accoladi.com",
+      "location": "Nashville, TN",
+      "start": "2022-06",
+      "end": "2022-08",
+      "bullets": [
+        "Rebuilt the company website (HTML/CSS/JavaScript) with the design team; managed timelines and communicated progress to stakeholders."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.S., Information Technology & Informatics",
+      "school": "Rutgers University",
+      "location": "New Brunswick, NJ",
+      "start": "2020-09",
+      "end": "2023-05",
+      "notes": "Dean's List (2021-2022)"
+    }
+  ],
+  "community_leadership": [
+    {
+      "role": "Mentor",
+      "org": "Big Brothers Big Sisters of America",
+      "start": "2023-02",
+      "end": null,
+      "bullets": [
+        "Mentors an 11-year-old on a consistent weekly basis -- demonstrates the reliability, follow-through, and relationship-building that community-centered work requires."
+      ]
+    },
+    {
+      "role": "Youth Ice Hockey Coach",
+      "org": "Mainland Mustangs",
+      "start": "2024-09",
+      "end": null,
+      "bullets": [
+        "Plans and leads structured practice sessions for youth athletes -- manages time pressure, adapts communication to the audience, and keeps participants engaged and motivated."
+      ]
+    }
+  ],
+  "certifications": [
+    "CompTIA Network+"
+  ]
+}
